@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Expense Details</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body
+  onload="protectPage();loadExpenses()"
+  class="min-h-screen bg-gray-100 flex items-center justify-center"
+>
+
+  <!-- Card -->
+  <div class="bg-white w-[500px] p-6 rounded shadow">
+
+    <h1 class="text-2xl font-semibold mb-4 text-center">
+      Expenses
+    </h1>
+
+    <!-- Expense List -->
+    <div
+      id="expenseList"
+      class="max-h-64 overflow-y-auto"
+    ></div>
+
+    <!-- Back -->
+    <a
+      href="home.html"
+      class="block text-center mt-5 text-blue-600 hover:underline"
+    >
+      ← Back to Home
+    </a>
+
+  </div>
+
+<script src="js/main.js"></script>
+<script src="js/expense.js"></script>
+</body>
+</html>

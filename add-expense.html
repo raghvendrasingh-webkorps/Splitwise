@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Expense</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body
+  onload="protectPage()"
+  class="min-h-screen bg-gray-100 flex items-center justify-center"
+>
+
+  <!-- Card -->
+  <div class="bg-white w-[380px] p-6 rounded shadow">
+
+    <h1 class="text-xl font-semibold mb-4 text-center">
+      Add Expense
+    </h1>
+
+    <!-- Expense Title -->
+    <input
+      id="title"
+      placeholder="Expense title"
+      class="border p-2 mb-3 w-full rounded"
+    >
+
+    <!-- Amount -->
+    <input
+      id="amount"
+      type="number"
+      placeholder="Amount"
+      class="border p-2 mb-4 w-full rounded"
+    >
+
+    <!-- Add Button -->
+    <button
+      onclick="addExpense()"
+      class="bg-green-500 hover:bg-green-600 text-white w-full py-2 rounded"
+    >
+      Add Expense
+    </button>
+
+  </div>
+
+<script src="js/main.js"></script>
+<script src="js/expense.js"></script>
+</body>
+</html>

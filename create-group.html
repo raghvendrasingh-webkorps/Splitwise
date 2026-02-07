@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Create Group</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body
+  onload="protectPage();loadUsers()"
+  class="min-h-screen bg-gray-100 flex items-center justify-center"
+>
+
+  <!-- Card -->
+  <div class="bg-white w-[400px] p-6 rounded shadow">
+
+    <h1 class="text-xl font-semibold mb-4 text-center">
+      Create Group
+    </h1>
+
+    <!-- Group Name -->
+    <input
+      id="groupName"
+      placeholder="Group Name"
+      class="border p-2 mb-4 w-full rounded"
+    >
+
+    <!-- Add Recipients -->
+    <h2 class="text-lg mb-2 font-medium">
+      Add Recipients
+    </h2>
+
+    <div
+      id="userList"
+      class="mb-4 max-h-40 overflow-y-auto border p-2 rounded"
+    ></div>
+
+    <!-- Create Button -->
+    <button
+      onclick="createGroup()"
+      class="bg-blue-500 hover:bg-blue-600 text-white w-full py-2 rounded"
+    >
+      Create Group
+    </button>
+  </div>
+
+<script src="js/main.js"></script>
+<script src="js/group.js"></script>
+</body>
+</html>
+
